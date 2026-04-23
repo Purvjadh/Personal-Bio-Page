@@ -7,7 +7,7 @@ education, skills, and social links.
 [View Live Site](https://purvjadh.netlify.app/)
 
 ## Screenshot
-![Bio Page Screenshot](purvajadh.netlify.app_.png)
+![Bio Page Screenshot](screenshot.png)
 
 ## About This Project
 A clean, structured personal bio page built using only HTML5. 
