@@ -7,7 +7,7 @@ education, skills, and social links.
 [View Live Site](https://purvjadh.netlify.app/)
 
 ## Screenshot
-![Screenshot](screenshot.png)
+![Bio Page Screenshot](screenshot.png)
 
 ## About This Project
 A clean, structured personal bio page built using only HTML5. 
@@ -27,7 +27,7 @@ readable by browsers, search engines, and screen readers alike.
 
 ## Usage
 1. Clone this repository
-git clone https://github.com/Purvjadh/Personal-Bio-Page
+git clone  https://github.com/Purvjadh/Personal-Bio-Page
 2. Open the project folder
 3. Double click `index.html` — it opens directly in your browser
 4. No installations, no dependencies, no setup needed
